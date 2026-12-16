@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Underground farm](guia/assets/banner-en.jpg)](https://inematds.github.io/fazenda-subterranea/guia/en/)
+[![Underground farm](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fazenda-subterranea/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ A buried farm that produces food without relying on the sun: a hydroponic **gard
 
 ## 📖 User guide
 
-Full guide (explainer page): **https://inematds.github.io/fazenda-subterranea/guia/en/**
+Full guide (explainer page): **https://linnoff88-dev.github.io/arckhe-fazenda-subterranea/guia/en/**
 
 ## Prompt to paste into your AI
 
@@ -34,7 +34,7 @@ The full prompt is in the "In practice" section of the guide.
 2. 🤖 **Research**: real parameters with sources in `pesquisa.md` (in Portuguese); what has no source is marked.
 3. 🤖 **Page**: `novo-guia.py` builds `guia/index.html` (PT), `guia/en/` and `guia/es/`; banners and photos via Codex.
 4. ⚙️ **Check**: `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py .` until READY; independent reviewer.
-5. 🧠 **Portal and publishing**: card on inema.club (`atualiza-portal`), commit and push.
+5. 🧠 **Portal and publishing**: card on arckhe (`atualiza-portal`), commit and push.
 6. 🤖 **Videos** through `/explicavideo` in inemaccbot, channel lives10: one explainer using the project's resources and one showing the project.
 
 ## Technical setup

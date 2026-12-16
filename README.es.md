@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Granja subterránea](guia/assets/banner-es.jpg)](https://inematds.github.io/fazenda-subterranea/guia/es/)
+[![Granja subterránea](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fazenda-subterranea/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ Una granja enterrada que produce comida sin depender del sol: **huerto** hidrop�
 
 ## 📖 Guía de uso
 
-Guía completa (página explicativa): **https://inematds.github.io/fazenda-subterranea/guia/es/**
+Guía completa (página explicativa): **https://linnoff88-dev.github.io/arckhe-fazenda-subterranea/guia/es/**
 
 ## Pedido para pegar en tu IA
 
@@ -34,7 +34,7 @@ El pedido completo está en la sección "En la práctica" de la guía.
 2. 🤖 **Investigación**: parámetros reales con fuente en `pesquisa.md` (en portugués); lo que no tiene fuente está marcado.
 3. 🤖 **Página**: `novo-guia.py` arma `guia/index.html` (PT), `guia/en/` y `guia/es/`; banners y fotos con Codex.
 4. ⚙️ **Revisión**: `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py .` hasta LISTO; revisor independiente.
-5. 🧠 **Portal y publicación**: tarjeta en inema.club (`atualiza-portal`), commit y push.
+5. 🧠 **Portal y publicación**: tarjeta en arckhe (`atualiza-portal`), commit y push.
 6. 🤖 **Videos** con `/explicavideo` en inemaccbot, canal lives10: un explicativo con los recursos del proyecto y otro que muestra el proyecto.
 
 ## Instalación técnica

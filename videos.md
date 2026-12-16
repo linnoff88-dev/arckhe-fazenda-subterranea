@@ -8,14 +8,14 @@ Regra de uso do reel de terceiro: ele foi só o ponto de partida. Não usar as i
 Conteúdo: os 5 módulos e como se alimentam, os números com fonte e os limites. Fonte: `guia/index.html` e `pesquisa.md`.
 
 ```
-/explicavideo Fazenda subterrânea: como cinco módulos (horta hidropônica com LED, aquaponia, galinheiro, cogumelos e minhocário) se alimentam debaixo da terra, com os números das fontes (FAO, NASA, Cornell, EPA) e o que ela não faz sozinha. Conteúdo em ~/projetos/fazenda-subterranea/guia/index.html e ~/projetos/fazenda-subterranea/pesquisa.md, 16x9, tutorial, no lives10
+/explicavideo Fazenda subterrânea: como cinco módulos (horta hidropônica com LED, aquaponia, galinheiro, cogumelos e minhocário) se alimentam debaixo da terra, com os números das fontes (FAO, NASA, Cornell, EPA) e o que ela não faz sozinha. Conteúdo em ~/projetos/arckhe-fazenda-subterranea/guia/index.html e ~/projetos/arckhe-fazenda-subterranea/pesquisa.md, 16x9, tutorial, no lives10
 ```
 
 ## 2. Vídeo mostrando o projeto (a página)
-Chamada: "Se faltasse comida por um mês, quanto do que você come você saberia produzir?" + a página grátis no inema.club. O link só entra depois de publicada: https://inematds.github.io/fazenda-subterranea/guia/
+Chamada: "Se faltasse comida por um mês, quanto do que você come você saberia produzir?" + a página grátis no arckhe. O link só entra depois de publicada: https://linnoff88-dev.github.io/arckhe-fazenda-subterranea/guia/
 
 ```
-/explicavideo Mostrar o projeto Fazenda subterrânea: abertura com a pergunta "se faltasse comida por um mês, quanto do que você come você saberia produzir?", os 5 módulos em uma frase cada, a ordem de construção em 8 passos e a página grátis no inema.club. Link https://inematds.github.io/fazenda-subterranea/guia/ , 9x16 e 16x9, no lives10
+/explicavideo Mostrar o projeto Fazenda subterrânea: abertura com a pergunta "se faltasse comida por um mês, quanto do que você come você saberia produzir?", os 5 módulos em uma frase cada, a ordem de construção em 8 passos e a página grátis no arckhe. Link https://linnoff88-dev.github.io/arckhe-fazenda-subterranea/guia/ , 9x16 e 16x9, no lives10
 ```
 
 ## Depois dos vídeos

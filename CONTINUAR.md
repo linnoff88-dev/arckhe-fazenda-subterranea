@@ -15,11 +15,11 @@
 ## Atualização 14:30 (guia pronto, falta publicar)
 - Guia PT/EN/ES, banners (arte do Codex), 3 READMEs e `videos.md` prontos e commitados. Revisor independente: 1ª rodada aprovado 7 (3 defeitos corrigidos), conferência PT/EN/ES aprovado 8,5, sem defeito aberto. `pronto-para-revisar.py`: só falham links do próprio repo (só respondem após publicar).
 - PLAYBOOK.md ficou de fora de propósito: obra física não tem comando para rodar e conferir; a skill proíbe inventar. O guia não linka playbook. Decisão a confirmar com o Nei.
-- Falta: OK do Nei para criar o repo público `inematds/fazenda-subterranea` e publicar (Pages via Actions); card no portal (`atualiza-portal`); 2 vídeos no lives10 pelo `/explicavideo` (comandos em `videos.md`); embed na `#video`.
+- Falta: OK do Nei para criar o repo público `linnoff88-dev/fazenda-subterranea` e publicar (Pages via Actions); card no portal (`atualiza-portal`); 2 vídeos no lives10 pelo `/explicavideo` (comandos em `videos.md`); embed na `#video`.
 
 ## Publicado (15/12/2026 ~18:15, com OK do Nei para repo público)
-- Repo público: https://github.com/inematds/fazenda-subterranea (branch `main`, autor inematds).
-- Pages por GitHub Actions (`.github/workflows/pages.yml`, serve a raiz da main; run verde): https://inematds.github.io/fazenda-subterranea/guia/ · `/guia/en/` · `/guia/es/` = HTTP 200.
+- Repo público: https://github.com/linnoff88-dev/arckhe-fazenda-subterranea (branch `main`, autor linnoff88-dev).
+- Pages por GitHub Actions (`.github/workflows/pages.yml`, serve a raiz da main; run verde): https://linnoff88-dev.github.io/arckhe-fazenda-subterranea/guia/ · `/guia/en/` · `/guia/es/` = HTTP 200.
 - `pronto-para-revisar.py` = PRONTO (os links do próprio repo agora respondem). Rolagem horizontal em 360 e 390 px (Playwright, PT/EN/ES, publicado): nenhuma.
 - **Material do reel de terceiro fora do repo:** `fonte/` (transcrição e quadros do reel) está no `.gitignore` e foi tirada do histórico antes do 1º push (git filter-repo; o link do reel também saiu do histórico). Continua no disco em `fonte/`. Histórico original guardado localmente: branch `backup-historia-original-com-fonte` (nunca dar push) e `~/projetos/output/fazenda-subterranea-backup/historia-original-20261215.bundle`.
 
